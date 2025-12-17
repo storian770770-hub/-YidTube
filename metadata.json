@@ -1,0 +1,8 @@
+{
+  "name": "YidTube - Jewish Video Content",
+  "description": "A YouTube-like platform tailored for the Haredi community, featuring Torah lectures, Kosher music, and 'Kosher Shorts' with smart content filtering.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
